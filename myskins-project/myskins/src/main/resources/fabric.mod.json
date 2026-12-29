@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "myskins",
+  "version": "0.1.0",
+  "name": "MySkins",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "myskins.MySkins"
+    ]
+  },
+  "mixins": [
+    "myskins.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "1.21.11",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}
